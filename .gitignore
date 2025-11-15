@@ -1,0 +1,14 @@
+#Cowrie Setup
+etc/cowrie.cfg
+etc/userdb.txt
+var/
+honeyfs/
+
+
+#Python artifacts
+__pycache__/
+*.pyc
+
+
+#Docker
+*.pid
